@@ -1,0 +1,24 @@
+APP DE CULTIVO - JARDIM DO L0UC0
+================================
+Arquivos (todos na raiz do repositório, sem pastas):
+  index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
+
+COMO COLOCAR NO AR (GitHub Pages, grátis)
+1. No Chrome, entre em github.com e crie uma conta grátis.
+   Se a tela ficar apertada: menu (3 pontos) > "Versão para computador".
+2. Toque em "+" > "New repository". Nome: cultivo. Marque "Public". Toque em "Create repository".
+3. Toque em "uploading an existing file". Envie os 5 arquivos (descompacte o zip antes).
+   Toque em "Commit changes".
+4. Settings > Pages. Em "Source", escolha "Deploy from a branch". Branch "main", pasta "/ (root)". Toque em "Save".
+5. Espere 1 a 2 minutos. O endereço aparece no topo da página, no formato:
+   https://SEUUSUARIO.github.io/cultivo/
+6. Abra o endereço no Chrome > menu (3 pontos) > "Instalar app" (ou "Adicionar à tela inicial").
+   O app abre em tela cheia e funciona offline.
+
+OBSERVAÇÕES
+- Os dados ficam só no aparelho (nada vai para a nuvem). Use Plantas > Backup de vez em quando.
+- Para levar os dados do app antigo: no antigo, Plantas > Backup > copie o texto.
+  No novo, Plantas > Backup > cole e toque em Importar. As fotos antigas vão junto.
+- As fotos novas ficam no aparelho em alta qualidade (até 2000 px) e não entram no backup.
+- Para atualizar o app depois: troque o index.html no repositório e abra o app online uma vez.
+- O repositório é público: qualquer pessoa com o endereço abre o app vazio. Seus dados não ficam nele.
